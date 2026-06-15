@@ -1,0 +1,15 @@
+{
+  "account_number": "ACC-2024-009821",
+  "customer_name": "Jordan Smith",
+  "meter_id": "MTR-00458-B",
+  "bill_date": "2024-03-05",
+  "due_date": "2024-03-25",
+  "billing_period_start": "2024-02-01",
+  "billing_period_end": "2024-02-29",
+  "previous_reading_kwh": 14821.0,
+  "current_reading_kwh": 15308.0,
+  "total_consumption_kwh": 487.0,
+  "subtotal_usd": 87.45,
+  "tax_usd": 11.37,
+  "total_amount_due_usd": 98.82
+}
